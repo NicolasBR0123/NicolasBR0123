@@ -22,7 +22,23 @@
 
 ### MEU TRABALHO COM AMAZON EKS
 
-![Amazon EKS — infraestrutura, CI/CD, deploy, escalabilidade, observabilidade, segurança, automação e manutenção](assets/eks.svg)
+[![Amazon EKS — infraestrutura, CI/CD, deploy, escalabilidade, observabilidade, segurança, automação e manutenção](eks.svg)](https://nicolasbr0123.github.io/NicolasBR0123/)
+
+[**Explorar o mapa interativo →**](https://nicolasbr0123.github.io/NicolasBR0123/)
+
+<details>
+<summary>Ver as oito áreas aqui no perfil</summary>
+
+- **Infraestrutura** (Terraform · AWS) — Provisionar o cluster.
+- **CI/CD** (Jenkins · Azure DevOps) — Validar uma nova versão.
+- **Deploy** (Helm · Argo CD) — Publicar uma aplicação.
+- **Escalabilidade** (HPA · Réplicas) — Ajustar a capacidade.
+- **Observabilidade** (Grafana · Datadog) — Investigar uma falha.
+- **Segurança** (Admission controllers) — Controlar mudanças.
+- **Automação** (Python · Shell) — Automatizar verificações.
+- **Manutenção** (Upgrades do EKS) — Atualizar o EKS.
+
+</details>
 
 ### EXPERIÊNCIA PROFISSIONAL
 ---
