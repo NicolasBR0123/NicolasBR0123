@@ -22,8 +22,12 @@
 
 ### MEU TRABALHO COM AMAZON EKS
 
+[![Abrir mapa interativo do Amazon EKS](eks.svg)](https://nicolasbr0123.github.io/NicolasBR0123/)
+
+[**Explorar o mapa interativo →**](https://nicolasbr0123.github.io/NicolasBR0123/)
+
 <details>
-<summary><img src="eks.svg" width="960" alt="Mapa do Amazon EKS"><br><strong>Ver atividades e exemplos de uso do EKS</strong></summary>
+<summary>Ver exemplos das oito áreas aqui no perfil</summary>
 
 <details>
 <summary><strong>Infraestrutura</strong> · Terraform · AWS</summary>
