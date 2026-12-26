@@ -24,7 +24,7 @@ section{padding:26px;background:#101d31;align-self:stretch;display:flex;flex-dir
 @keyframes travel{to{transform:rotate(360deg)}}
 .flash{animation:shine 16s ease-in-out infinite}
 .comet{animation:travel 16s linear infinite;transform-origin:0 0}
-@media(prefers-reduced-motion:reduce){.flash,.comet{animation:none;opacity:0}}
+body.quiet .comet{visibility:hidden;animation-play-state:paused}
 </style></defs>
 <rect width="960" height="560" rx="22" fill="url(#sky)"/><rect width="960" height="560" rx="22" fill="url(#grid)"/>
 <g transform="translate(480 280)" text-anchor="middle">
@@ -101,7 +101,7 @@ q('#prev').onclick=()=>show(index-1)
 q('#next').onclick=()=>show(index+1)
 document.onkeydown=e=>{if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1));if(nodes.includes(e.target))nodes[index].focus()}}
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
-let paused=false,resume=false
+let paused=reduced,resume=false
 function tour(on){
 clearInterval(timer)
 running=on
@@ -109,13 +109,16 @@ q('#tour').textContent=on?'Pausar sequência':'Iniciar sequência'
 q('[aria-live]').setAttribute('aria-live',on?'off':'polite')
 if(on)timer=setInterval(()=>{if(!document.hidden)show(index+1,true)},10000)
 }
-q('#tour').onclick=()=>{if(paused){paused=false;document.body.classList.remove('paused');q('#pause').textContent='Pausar movimento'}tour(!running)}
+q('#tour').onclick=()=>{if(paused){paused=false;document.body.classList.remove('paused','quiet');q('#pause').textContent='Pausar movimento'}tour(!running)}
 q('#pause').onclick=()=>{
-paused=document.body.classList.toggle('paused')
+document.body.classList.remove('quiet');paused=document.body.classList.toggle('paused')
 q('#pause').textContent=paused?'Retomar movimento':'Pausar movimento'
 if(paused){resume=running;tour(false)}else if(resume)tour(true)
 }
-if(reduced)q('#pause').hidden=true
+if(reduced){
+document.body.classList.add('quiet','paused')
+q('#pause').textContent='Ativar animação'
+}
 show(0,true)
-tour(false)
+tour(!reduced)
 </script></html>

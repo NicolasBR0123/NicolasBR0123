@@ -9,7 +9,7 @@
 @keyframes travel{to{transform:rotate(360deg)}}
 .flash{animation:shine 16s ease-in-out infinite}
 .comet{animation:travel 16s linear infinite;transform-origin:0 0}
-@media(prefers-reduced-motion:reduce){.flash,.comet{animation:none;opacity:0}}
+@media(prefers-reduced-motion:reduce){.comet{display:none}.flash{animation-timing-function:ease-in-out}}
 </style></defs>
 <rect width="960" height="560" rx="22" fill="url(#sky)"/><rect width="960" height="560" rx="22" fill="url(#grid)"/>
 <g transform="translate(480 280)" text-anchor="middle">
