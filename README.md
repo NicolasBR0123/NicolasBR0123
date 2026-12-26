@@ -4,6 +4,28 @@
   </a>
 </div>
 
+### MEU TRABALHO COM AMAZON EKS
+
+Clique em uma área para abrir ou fechar o exemplo aqui no perfil.
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-manutencao.svg" width="240" alt="Manutenção · Upgrades do EKS"></picture></summary><p align="left"><strong>Atualizar o EKS</strong></p><p align="left">Um upgrade envolve verificar APIs em desuso, conferir a compatibilidade dos complementos e planejar a atualização dos nós.</p><p align="left"><strong>Exemplo</strong> · Verificar a disponibilidade das aplicações durante a substituição gradual dos nós.</p></details></td>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-infra.svg" width="240" alt="Infraestrutura · Terraform · AWS"></picture></summary><p align="left"><strong>Provisionar o cluster</strong></p><p align="left">O Terraform descreve a infraestrutura na AWS em código. Antes de aplicar uma mudança, o plano mostra quais recursos serão criados, alterados ou removidos.</p><p align="left"><strong>Exemplo</strong> · Revisar o plano antes de alterar um grupo de nós.</p></details></td>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-cicd.svg" width="240" alt="CI/CD · Jenkins · Azure DevOps"></picture></summary><p align="left"><strong>Validar uma nova versão</strong></p><p align="left">Pipelines no Jenkins ou no Azure DevOps automatizam testes e verificações de segurança antes de liberar uma versão para implantação.</p><p align="left"><strong>Exemplo</strong> · Interromper a entrega se um teste de integração falhar.</p></details></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-automacao.svg" width="240" alt="Automação · Python · Shell"></picture></summary><p align="left"><strong>Automatizar verificações</strong></p><p align="left">Scripts em Python e Shell tornam tarefas repetitivas de operação mais rápidas e consistentes.</p><p align="left"><strong>Exemplo</strong> · Gerar um relatório dos pods com reinicializações frequentes por namespace.</p></details></td>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-centro.svg" width="240" alt="Amazon EKS · Kubernetes na AWS"></picture></summary><p align="left"><strong>Como uso o EKS</strong></p><p align="left">O Amazon EKS é o serviço gerenciado de Kubernetes da AWS. O mapa reúne oito áreas do meu trabalho com clusters e aplicações.</p><p align="left">Abra uma das áreas ao redor para ver um exemplo.</p></details></td>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-deploy.svg" width="240" alt="Deploy · Helm · Argo CD"></picture></summary><p align="left"><strong>Publicar uma aplicação</strong></p><p align="left">O Helm organiza os recursos do Kubernetes em charts. O Argo CD compara a configuração do Git com o estado do cluster e mostra as diferenças.</p><p align="left"><strong>Exemplo</strong> · Conferir se os novos pods estão prontos depois de trocar a versão da imagem.</p></details></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-seguranca.svg" width="240" alt="Segurança · Admission controllers"></picture></summary><p align="left"><strong>Controlar mudanças</strong></p><p align="left">Os controladores de admissão avaliam requisições ao Kubernetes antes de gravar alterações no cluster. As políticas podem validar ou modificar recursos.</p><p align="left"><strong>Exemplo</strong> · Recusar a criação de um pod que solicite privilégios fora da política definida.</p></details></td>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-observabilidade.svg" width="240" alt="Observabilidade · Grafana · Datadog"></picture></summary><p align="left"><strong>Investigar uma falha</strong></p><p align="left">Painéis e alertas ajudam a correlacionar latência, erros e consumo de recursos. Grafana e Datadog dão visibilidade ao comportamento dos serviços.</p><p align="left"><strong>Exemplo</strong> · Comparar a taxa de erros antes e depois de um deploy.</p></details></td>
+<td width="33%" valign="top" align="center"><details><summary><picture><img src="eks-escala.svg" width="240" alt="Escalabilidade · HPA · Réplicas"></picture></summary><p align="left"><strong>Ajustar a capacidade</strong></p><p align="left">O Horizontal Pod Autoscaler (HPA) ajusta o número de réplicas de uma aplicação de acordo com métricas e limites definidos.</p><p align="left"><strong>Exemplo</strong> · Aumentar as réplicas durante um pico de CPU e reduzi-las quando a demanda cair.</p></details></td>
+</tr>
+</table>
+
 ### UM POUCO SOBRE MIM
 ---
 
@@ -19,89 +41,6 @@
 * ⚙️ Especialista em observabilidade, monitoramento e criação de pipelines CI/CD.
 
 <br><br>
-
-### MEU TRABALHO COM AMAZON EKS
-
-[![Abrir mapa interativo do Amazon EKS](eks.svg)](https://nicolasbr0123.github.io/NicolasBR0123/)
-
-[**Explorar o mapa interativo →**](https://nicolasbr0123.github.io/NicolasBR0123/)
-
-<details>
-<summary>Ver exemplos das oito áreas aqui no perfil</summary>
-
-<details>
-<summary><strong>Infraestrutura</strong> · Terraform · AWS</summary>
-
-O Terraform descreve a infraestrutura na AWS em código. Antes de aplicar uma mudança, o plano mostra quais recursos serão criados, alterados ou removidos.
-
-**Exemplo** — Revisar o plano antes de alterar um grupo de nós.
-
-</details>
-
-<details>
-<summary><strong>CI/CD</strong> · Jenkins · Azure DevOps</summary>
-
-Pipelines no Jenkins ou no Azure DevOps automatizam testes e verificações de segurança antes de liberar uma versão para implantação.
-
-**Exemplo** — Interromper a entrega se um teste de integração falhar.
-
-</details>
-
-<details>
-<summary><strong>Deploy</strong> · Helm · Argo CD</summary>
-
-O Helm organiza os recursos do Kubernetes em charts. O Argo CD compara a configuração do Git com o estado do cluster e mostra as diferenças.
-
-**Exemplo** — Conferir se os novos pods estão prontos depois de trocar a versão da imagem.
-
-</details>
-
-<details>
-<summary><strong>Escalabilidade</strong> · HPA · Réplicas</summary>
-
-O Horizontal Pod Autoscaler (HPA) ajusta o número de réplicas de uma aplicação de acordo com métricas e limites definidos.
-
-**Exemplo** — Aumentar as réplicas durante um pico de CPU e reduzi-las quando a demanda cair.
-
-</details>
-
-<details>
-<summary><strong>Observabilidade</strong> · Grafana · Datadog</summary>
-
-Painéis e alertas ajudam a correlacionar latência, erros e consumo de recursos. Grafana e Datadog dão visibilidade ao comportamento dos serviços.
-
-**Exemplo** — Comparar a taxa de erros antes e depois de um deploy.
-
-</details>
-
-<details>
-<summary><strong>Segurança</strong> · Admission controllers</summary>
-
-Os controladores de admissão avaliam requisições ao Kubernetes antes de gravar alterações no cluster. As políticas podem validar ou modificar recursos.
-
-**Exemplo** — Recusar a criação de um pod que solicite privilégios fora da política definida.
-
-</details>
-
-<details>
-<summary><strong>Automação</strong> · Python · Shell</summary>
-
-Scripts em Python e Shell tornam tarefas repetitivas de operação mais rápidas e consistentes.
-
-**Exemplo** — Gerar um relatório dos pods com reinicializações frequentes por namespace.
-
-</details>
-
-<details>
-<summary><strong>Manutenção</strong> · Upgrades do EKS</summary>
-
-Um upgrade envolve verificar APIs em desuso, conferir a compatibilidade dos complementos e planejar a atualização dos nós.
-
-**Exemplo** — Verificar a disponibilidade das aplicações durante a substituição gradual dos nós.
-
-</details>
-
-</details>
 
 ### EXPERIÊNCIA PROFISSIONAL
 ---

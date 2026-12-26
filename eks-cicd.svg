@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="158" viewBox="0 0 256 158">
+<title>CI/CD · Jenkins · Azure DevOps</title>
+<defs><radialGradient id="bg" cy=".27" r=".85"><stop stop-color="#65caff" stop-opacity=".15"/><stop offset="1" stop-color="#65caff" stop-opacity="0"/></radialGradient><linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#53a3ff"/><stop offset="1" stop-color="#2046cf"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',Arial,sans-serif} @keyframes lit{0%,100%{opacity:1}11%,89%{opacity:0}}.glow{animation:lit 20s ease-in-out -17.5s infinite}@keyframes turn{to{transform:rotate(360deg)}}.turn{animation:turn 20s linear infinite;transform-origin:0 0}@media(prefers-reduced-motion:reduce){.turn{animation:none}}</style>
+<rect width="256" height="158" rx="16" fill="#0b1526"/><rect width="256" height="158" rx="16" fill="url(#bg)"/>
+<g text-anchor="middle" fill="#65caff">
+
+<g class="glow"><rect x="1.5" y="1.5" width="253" height="155" rx="15" fill="#65caff" fill-opacity=".08" stroke="#65caff" stroke-width="3"/><circle cx="128" cy="49" r="39" opacity=".15"/><circle cx="128" cy="49" r="34" fill="none" stroke="#65caff"/></g>
+<text x="25" y="27" font-size="14" font-weight="600">02</text><path d="M225 21h12m-6 -6v12" stroke="#65caff" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(128 49)"><circle r="28" fill="#0b192e" stroke="#65caff" stroke-width="2"/><path d="M-10 -7V7 M10 -7V-3 Q10 3 0 3T-10 8 M-6 -11a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M14 -11a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M-6 11a4 4 0 1 1-8 0 4 4 0 1 1 8 0" fill="none" stroke="#65caff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="128" y="108" font-size="22" font-weight="700">CI/CD</text><text x="128" y="135" font-size="17" fill="#dce6f4">Jenkins · Azure DevOps</text>
+</g></svg>
