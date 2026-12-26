@@ -48,9 +48,20 @@ Clique em uma área para abrir ou fechar o exemplo aqui no perfil.
 <details open>
   <summary><img src="https://www.google.com/s2/favicons?sz=64&domain=pottencial.com.br" width="16" height="16"/> <b>Pottencial Seguradora</b> | Analista Pleno (Site Reliability Engineer) <i>(Mai 2026 – o momento)</i></summary>
   <br>
-  <p><i>🛡️ Insurtech líder no Brasil, revolucionando o mercado de seguros e garantias através da tecnologia.</i></p>
+  <p>Trabalho na confiabilidade, na automação e na evolução da plataforma em <strong>AWS e Azure</strong> para que os times de desenvolvimento tenham autonomia desde a escrita do código até a entrega em produção.</p>
+  <p>🏆 <strong>Reconhecido como destaque da equipe por dois meses consecutivos.</strong></p>
   <ul>
-    <li>Atuação focada na confiabilidade, escalabilidade e arquitetura resiliente de infraestrutura em nuvem e mensageria.</li>
+    <li><strong>CI/CD no Azure DevOps.</strong> Projeto e padronizo pipelines com templates reutilizáveis para build, testes, análise de qualidade do código e deploy.</li>
+    <li><strong>Infraestrutura como código.</strong> Mantenho um monorepo de módulos reutilizáveis do Terraform com versionamento semântico e geração automática de tags por módulo. Automatizo a validação da estrutura e dos padrões em pull requests e uso o GitHub Actions para executar <code>plan</code> e <code>apply</code> em um fluxo GitOps.</li>
+    <li><strong>Governança de repositórios Git.</strong> Defino estratégias de branches, regras de proteção e políticas de pull requests com revisão obrigatória para mudanças de infraestrutura.</li>
+    <li><strong>Kubernetes no Amazon EKS.</strong> Sustento os clusters e atualizo versões do Kubernetes, add-ons e grupos de nós. Trabalho com Helm e Istio, configuro o escalonamento automático com HPA e otimizo o uso de recursos.</li>
+    <li><strong>Amazon ElastiCache.</strong> Atuei na modernização dos clusters de cache em produção, com a migração de Redis para Valkey. Uso Terraform para provisionar o controle de acesso por função (RBAC) com usuários e grupos, a criptografia em trânsito (TLS) e a criptografia em repouso nos ambientes de desenvolvimento, homologação e produção.</li>
+    <li><strong>Aplicações e microfrontends.</strong> Faço a entrega com Amazon S3 e CloudFront, incluindo a configuração de certificados TLS e DNS.</li>
+    <li><strong>Agentes de build.</strong> Gerencio a imagem base dos agentes e trato as vulnerabilidades identificadas.</li>
+    <li><strong>Segurança e acessos.</strong> Gerencio permissões, chaves e segredos com IAM, KMS e Secrets Manager, mantendo os acessos segregados por ambiente.</li>
+    <li><strong>Observabilidade.</strong> Monitoro os serviços e investigo a causa raiz de incidentes com Datadog, OpenSearch, CloudWatch e Azure Monitor.</li>
+    <li><strong>Automação e custos.</strong> Desenvolvo automações em Bash e PowerShell com a AWS CLI para inventariar recursos e analisar custos.</li>
+    <li><strong>Apoio aos times.</strong> Auxilio as equipes em deploys, diagnóstico de problemas e adoção de boas práticas de engenharia.</li>
   </ul>
 </details>
 
