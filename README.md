@@ -20,6 +20,10 @@
 
 <br><br>
 
+### MEU TRABALHO COM AMAZON EKS
+
+![Amazon EKS — infraestrutura, CI/CD, deploy, escalabilidade, observabilidade, segurança, automação e manutenção](assets/eks.svg)
+
 ### EXPERIÊNCIA PROFISSIONAL
 ---
 

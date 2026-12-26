@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">Meu trabalho com Amazon EKS</title><desc id="desc">Infraestrutura — Terraform · AWS. CI/CD — Jenkins · Azure DevOps. Deploy — Helm · Argo CD. Escalabilidade — HPA · Réplicas. Observabilidade — Grafana · Datadog. Segurança — Admission controllers. Automação — Python · Shell. Manutenção — Upgrades do EKS</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#243652"/></pattern>
+<radialGradient id="sky"><stop stop-color="#163666"/><stop offset="1" stop-color="#091222"/></radialGradient>
+<linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#53a3ff"/><stop offset="1" stop-color="#2046cf"/></linearGradient>
+<style>text{font-family:'Segoe UI',Arial,sans-serif;font-weight:650}
+@keyframes flash{0%,100%{opacity:1}10%,90%{opacity:0}}
+@keyframes move{to{stroke-dashoffset:32}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flash{animation:flash 16s ease-in-out infinite}.flow{animation:move 2s linear infinite}.spin{animation:spin 32s linear infinite}
+@media(prefers-reduced-motion:reduce){.flash,.spin,.flow{animation:none}.flash{opacity:0}}
+</style></defs>
+<rect width="960" height="560" rx="22" fill="url(#sky)"/><rect width="960" height="560" rx="22" fill="url(#grid)"/>
+<g transform="translate(480 280)" text-anchor="middle">
+<g stroke="#3c5c86" fill="none"><ellipse rx="236" ry="174"/><ellipse rx="244" ry="182" stroke-dasharray="2 8"/><circle r="114" stroke-dasharray="1 5"/></g>
+<g stroke="#b39aff" fill="none"><path d="M0 0L0 -174" stroke-opacity=".25"/><path class="flow" d="M0 -174L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(0 -174)" fill="#b39aff">
+<g class="flash" style="animation-delay:-16s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#b39aff" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#b39aff" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M0 -14 15 -6 0 2 -15 -6Z M-15 1 0 9 15 1 M-15 8 0 16 15 8" stroke="#b39aff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="middle"><text x="0" y="-71" font-size="21">Infraestrutura</text><text x="0" y="-48" fill="#d0dcee" font-size="17" style="font-weight:400">Terraform · AWS</text></g></g>
+<g stroke="#65caff" fill="none"><path d="M0 0L167 -123" stroke-opacity=".25"/><path class="flow" d="M167 -123L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(167 -123)" fill="#65caff">
+<g class="flash" style="animation-delay:-14s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#65caff" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#65caff" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M-10 -7V7 M10 -7V-3 Q10 3 0 3T-10 8 M-6 -11a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M14 -11a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M-6 11a4 4 0 1 1-8 0 4 4 0 1 1 8 0" stroke="#65caff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="start"><text x="46" y="-2" font-size="21">CI/CD</text><text x="46" y="21" fill="#d0dcee" font-size="17" style="font-weight:400">Jenkins · Azure DevOps</text></g></g>
+<g stroke="#53e3dc" fill="none"><path d="M0 0L236 0" stroke-opacity=".25"/><path class="flow" d="M236 0L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(236 0)" fill="#53e3dc">
+<g class="flash" style="animation-delay:-12s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#53e3dc" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#53e3dc" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M0 -16 14 -8 14 8 0 16 -14 8 -14 -8Z M-14 -8 0 0 14 -8 M0 0V16 M-7 -12 7 -4" stroke="#53e3dc" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="start"><text x="46" y="-2" font-size="21">Deploy</text><text x="46" y="21" fill="#d0dcee" font-size="17" style="font-weight:400">Helm · Argo CD</text></g></g>
+<g stroke="#74e5ad" fill="none"><path d="M0 0L167 123" stroke-opacity=".25"/><path class="flow" d="M167 123L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(167 123)" fill="#74e5ad">
+<g class="flash" style="animation-delay:-10s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#74e5ad" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#74e5ad" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M-14 -4V-14H-4 M-14 -14 -3 -3 M14 4V14H4 M14 14 3 3 M4 -14H14V-4 M14 -14 3 -3 M-4 14H-14V4 M-14 14 -3 3" stroke="#74e5ad" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="start"><text x="46" y="-2" font-size="21">Escalabilidade</text><text x="46" y="21" fill="#d0dcee" font-size="17" style="font-weight:400">HPA · Réplicas</text></g></g>
+<g stroke="#ffbe60" fill="none"><path d="M0 0L0 174" stroke-opacity=".25"/><path class="flow" d="M0 174L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(0 174)" fill="#ffbe60">
+<g class="flash" style="animation-delay:-8s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#ffbe60" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#ffbe60" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M-17 1H-10L-5 -12 2 13 8 -6 11 1H17" stroke="#ffbe60" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="middle"><text x="0" y="65" font-size="21">Observabilidade</text><text x="0" y="88" fill="#d0dcee" font-size="17" style="font-weight:400">Grafana · Datadog</text></g></g>
+<g stroke="#ff9077" fill="none"><path d="M0 0L-167 123" stroke-opacity=".25"/><path class="flow" d="M-167 123L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(-167 123)" fill="#ff9077">
+<g class="flash" style="animation-delay:-6s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#ff9077" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#ff9077" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M0 -16 13 -10V0Q13 10 0 16Q-13 10 -13 0V-10Z M-6 0 -2 4 6 -5" stroke="#ff9077" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="end"><text x="-46" y="-2" font-size="21">Segurança</text><text x="-46" y="21" fill="#d0dcee" font-size="17" style="font-weight:400">Admission controllers</text></g></g>
+<g stroke="#fa8fca" fill="none"><path d="M0 0L-236 0" stroke-opacity=".25"/><path class="flow" d="M-236 0L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(-236 0)" fill="#fa8fca">
+<g class="flash" style="animation-delay:-4s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#fa8fca" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#fa8fca" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M-9 -7 -16 0 -9 7 M9 -7 16 0 9 7 M4 -13 -4 13" stroke="#fa8fca" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="end"><text x="-46" y="-2" font-size="21">Automação</text><text x="-46" y="21" fill="#d0dcee" font-size="17" style="font-weight:400">Python · Shell</text></g></g>
+<g stroke="#889fff" fill="none"><path d="M0 0L-167 -123" stroke-opacity=".25"/><path class="flow" d="M-167 -123L0 0" stroke-dasharray="4 12" stroke-width="2" opacity=".7"/></g>
+<g transform="translate(-167 -123)" fill="#889fff">
+<g class="flash" style="animation-delay:-2s"><circle r="47" opacity=".09"/><circle r="39" opacity=".18"/><circle r="35" stroke="#889fff" stroke-width="2" fill="none"/></g>
+<circle r="29" fill="#0b192e" stroke="#889fff" stroke-width="2"/><circle r="26" opacity=".1"/>
+<path d="M14 -3A14 14 0 0 0 -12 -7L-14 -3 M-14 -12V-3H-5 M-14 3A14 14 0 0 0 12 7L14 3 M14 12V3H5" stroke="#889fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="end"><text x="-46" y="-2" font-size="21">Manutenção</text><text x="-46" y="21" fill="#d0dcee" font-size="17" style="font-weight:400">Upgrades do EKS</text></g></g><circle r="104" fill="#0b1a34" stroke="#3a69ad"/><circle r="98" fill="none" stroke="#628cce" stroke-width="2" stroke-dasharray="32 122" class="spin"/>
+<g transform="translate(0 -30)"><path d="M0 -44 34 -27 43 10 19 40 -19 40 -43 10 -34 -27Z" fill="url(#blue)"/>
+<g class="spin" stroke="white" stroke-width="4" stroke-linecap="round"><circle r="24" fill="none"/><path transform="rotate(0)" d="M0 -7V-33"/><path transform="rotate(51.42857142857143)" d="M0 -7V-33"/><path transform="rotate(102.85714285714286)" d="M0 -7V-33"/><path transform="rotate(154.28571428571428)" d="M0 -7V-33"/><path transform="rotate(205.71428571428572)" d="M0 -7V-33"/><path transform="rotate(257.14285714285717)" d="M0 -7V-33"/><path transform="rotate(308.57142857142856)" d="M0 -7V-33"/><circle r="7" fill="#214ccf"/></g></g>
+<text y="43" font-size="26" fill="white">Amazon EKS</text>
+<path d="M-36 54Q0 73 36 54 M29 54L38 52 35 61" fill="none" stroke="#ffae38" stroke-width="3" stroke-linecap="round"/>
+</g></svg>
